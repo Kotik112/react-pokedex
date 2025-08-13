@@ -1,0 +1,32 @@
+.table {
+    width: 50%;
+    border-collapse: collapse;
+    font-size: 1.2rem;
+
+    user-select: none;
+}
+
+.table thead {
+    border-bottom: 2px solid #ddd;
+}
+
+.table thead th {
+    text-align: left;
+}
+
+.table tbody td {
+    text-align: left;
+    font-weight: 700;
+}
+
+.table thead th:last-child {
+    text-align: right;
+}
+
+.table tbody td.number {
+    text-align: right;
+}
+
+.statTitle {
+    font-weight: 600;
+}

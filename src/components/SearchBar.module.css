@@ -1,0 +1,17 @@
+.searchInput {
+    width: 250px;
+    padding: 0.5rem 0.75rem 0.5rem 2rem;
+    border: 2px solid #CCC;
+    border-radius: 0.5rem;
+    background-image: url('../assets/search.png');
+    background-repeat: no-repeat;
+    background-position: 0.5rem center;
+    background-size: 20px 20px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.searchInput:focus {
+    border-color: #66afe9;
+    box-shadow: 0 0 3px rgba(102, 175, 233, 0.6);
+}

@@ -1,0 +1,63 @@
+.images {
+    --slot: 100px;
+    --gap: 0.5rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap);
+    margin: 0.5rem 0;
+
+    width: calc(var(--slot) * 2 + var(--gap));
+}
+
+.image > img {
+    height: var(--slot);
+    width: var(--slot);
+    object-fit: contain;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.header {
+    margin-bottom: 0.5rem;
+}
+
+.card {
+    background-color: #f0fdef;
+    border: 10px solid;
+    border-radius: 1rem;
+    padding: 1rem;
+    transition: transform 0.3s ease-in-out;
+    user-select: none;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card[data-type="normal"]   { border-color: var(--type-normal); }
+.card[data-type="fire"]     { border-color: var(--type-fire); }
+.card[data-type="water"]    { border-color: var(--type-water); }
+.card[data-type="electric"] { border-color: var(--type-electric); }
+.card[data-type="grass"]    { border-color: var(--type-grass); }
+.card[data-type="ice"]      { border-color: var(--type-ice); }
+.card[data-type="fighting"] { border-color: var(--type-fighting); }
+.card[data-type="poison"]   { border-color: var(--type-poison); }
+.card[data-type="ground"]   { border-color: var(--type-ground); }
+.card[data-type="flying"]   { border-color: var(--type-flying); }
+.card[data-type="psychic"]  { border-color: var(--type-psychic); }
+.card[data-type="bug"]      { border-color: var(--type-bug); }
+.card[data-type="rock"]     { border-color: var(--type-rock); }
+.card[data-type="ghost"]    { border-color: var(--type-ghost); }
+.card[data-type="dragon"]   { border-color: var(--type-dragon); }
+.card[data-type="dark"]     { border-color: var(--type-dark); }
+.card[data-type="steel"]    { border-color: var(--type-steel); }
+.card[data-type="fairy"]    { border-color: var(--type-fairy); }
+

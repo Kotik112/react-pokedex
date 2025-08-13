@@ -1,0 +1,15 @@
+.metaTable {
+    margin-top: 1rem;
+    width: 90%;
+    border-collapse: collapse;
+    font-size: 1.2rem;
+}
+
+.metaTable td {
+    padding: 0.25rem 0.5rem;
+    border-bottom: 1px solid #ddd
+}
+
+.metaTable tr:last-child td {
+    border-bottom: none;
+}

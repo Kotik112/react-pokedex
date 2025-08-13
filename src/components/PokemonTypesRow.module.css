@@ -1,0 +1,40 @@
+.typeRow {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    justify-content: center;
+}
+
+.typeBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 9999px;
+    color: white;
+    font-weight: 600;
+}
+
+.type-normal    { background-color: var(--type-normal); }
+.type-fire      { background-color: var(--type-fire); }
+.type-water     { background-color: var(--type-water); }
+.type-electric  { background-color: var(--type-electric); }
+.type-grass     { background-color: var(--type-grass); }
+.type-ice       { background-color: var(--type-ice); color: black; } /* better contrast */
+.type-fighting  { background-color: var(--type-fighting); }
+.type-poison    { background-color: var(--type-poison); }
+.type-ground    { background-color: var(--type-ground); color: black; }
+.type-flying    { background-color: var(--type-flying); }
+.type-psychic   { background-color: var(--type-psychic); }
+.type-bug       { background-color: var(--type-bug); color: black; }
+.type-rock      { background-color: var(--type-rock); color: black; }
+.type-ghost     { background-color: var(--type-ghost); }
+.type-dragon    { background-color: var(--type-dragon); }
+.type-dark      { background-color: var(--type-dark); }
+.type-steel     { background-color: var(--type-steel); color: black; }
+.type-fairy     { background-color: var(--type-fairy); }
+
+.typeIcon {
+    width: 30px;
+    height: 30px;
+}

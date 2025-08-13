@@ -1,0 +1,32 @@
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    background-color: #9AD1D4;
+
+    --type-normal:    #A8A77A;
+    --type-fire:      #EE8130;
+    --type-water:     #6390F0;
+    --type-electric:  #F7D02C;
+    --type-grass:     #7AC74C;
+    --type-ice:       #96D9D6;
+    --type-fighting:  #C22E28;
+    --type-poison:    #A33EA1;
+    --type-ground:    #E2BF65;
+    --type-flying:    #A98FF3;
+    --type-psychic:   #F95587;
+    --type-bug:       #A6B91A;
+    --type-rock:      #B6A136;
+    --type-ghost:     #735797;
+    --type-dragon:    #6F35FC;
+    --type-dark:      #705746;
+    --type-steel:     #B7B7CE;
+    --type-fairy:     #D685AD;
+}
+
+a {
+    font-weight: 500;
+    color: #20063B;
+    text-decoration: inherit;
+}
+a:hover {
+    color: #4e108e;
+}
